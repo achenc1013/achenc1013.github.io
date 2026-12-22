@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.niyagee.app",
+      "sha256_cert_fingerprints": [
+        "4B:AF:2B:9B:B4:2A:C5:46:1F:70:95:68:A7:A2:63:23:78:51:D7:18:5D:B1:C1:1F:F5:F8:22:87:C0:3A:EE:F5"
+      ]
+    }
+  }
+]
